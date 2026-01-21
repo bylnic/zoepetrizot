@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoé Pétrisot - Communication Écrite et Visuelle</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-bg': '#f5f5dc',    // Light beige / Off-white
+                        'accent-green': '#8fbc8f',  // Sage green
+                        'text-dark': '#4b3832',     // Dark brown / Grey
+                        'light-grey': '#e0e0e0',
+                        'white': '#ffffff',
+                    },
+                    fontFamily: {
+                        display: ['"Dancing Script"', 'cursive'],
+                        sans: ['"Open Sans"', 'sans-serif'],
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        bounceIn: {
+                            '0%, 20%, 40%, 60%, 80%, 100%': {
+                                transform: 'translateY(0)',
+                            },
+                            '50%': {
+                                transform: 'translateY(-10px)',
+                            },
+                        },
+                    },
+                    animation: {
+                        fadeInUp: 'fadeInUp 0.6s ease-out forwards',
+                        bounceIn: 'bounceIn 1.5s ease-in-out infinite',
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply font-sans text-text-dark bg-primary-bg leading-relaxed;
+            }
+            h1, h2, h3 {
+                @apply font-display text-center text-text-dark mb-6;
+            }
+            h1 {
+                @apply text-5xl md:text-6xl;
+            }
+            h2 {
+                @apply text-4xl md:text-5xl;
+            }
+            h3 {
+                @apply text-3xl md:text-4xl;
+            }
+            section {
+                @apply py-16 md:py-20 mb-10 bg-white shadow-lg rounded-xl relative overflow-hidden;
+            }
+            section:nth-of-type(even) {
+                @apply bg-light-grey;
+            }
+            .container {
+                @apply max-w-7xl mx-auto px-4;
+            }
+            /* Custom list checkmark */
+            .service-item-list li {
+                @apply relative pl-6 mb-2 text-left;
+            }
+            .service-item-list li::before {
+                content: "✓";
+                @apply absolute left-0 text-accent-green font-bold;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="bg-primary-bg py-5 md:py-8 text-center sticky top-0 z-50 shadow-md">
+        <div class="container flex flex-col md:flex-row items-center justify-between gap-4">
+            <a href="#presentation" class="flex flex-col items-center group">
+                <img "decoding="async" src="logo.jpg" alt="A beautiful landscape" style="width: 150px; height: 150px;">
+            
+            </a>
+            <nav class="w-full md:w-auto mt-4 md:mt-0">
+                <ul class="flex flex-col md:flex-row justify-center gap-x-8 gap-y-3 flex-wrap text-lg md:text-xl font-semibold">
+                    <li><a href="#presentation" class="block py-2 px-4 text-text-dark hover:text-accent-green hover:bg-accent-green/[0.1] rounded-lg transition-all duration-300">Présentation</a></li>
+                    <li><a href="#services" class="block py-2 px-4 text-text-dark hover:text-accent-green hover:bg-accent-green/[0.1] rounded-lg transition-all duration-300">Services</a></li>
+                    <li><a href="#pricing" class="block py-2 px-4 text-text-dark hover:text-accent-green hover:bg-accent-green/[0.1] rounded-lg transition-all duration-300">Tarifs</a></li>
+                    <li><a href="#contact" class="block py-2 px-4 text-text-dark hover:text-accent-green hover:bg-accent-green/[0.1] rounded-lg transition-all duration-300">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Presentation Section -->
+        <section id="presentation" class="animate-fadeInUp text-center">
+            <div class="container">
+                <p class="max-w-3xl mx-auto px-4 text-lg md:text-xl mb-6">
+
+                <h2 class="text-accent-green text-4xl md:text-5xl mt-4">Communication écrite et visuelle</h2> </p>
+                <p class="font-display text-4xl md:text-5xl text-text-dark mb-10 mt-2">Je donne vie à vos idées.</p>
+                <p class="max-w-3xl mx-auto px-4 text-lg md:text-xl mb-6">
+                    Vous avez des idées mais manquez de temps ou de clarté pour les concrétiser ?
+                </p>
+               <p>
+                    Je vous aide à transformer vos pensées, même brouillonnes, en messages clairs, visuels simples et supports prêts à être utilisés ou imprimés.
+                </p>
+                <p class="max-w-3xl mx-auto px-4 text-lg md:text-xl mb-10 font-semibold text-accent-green">
+                    Mon objectif est de vous faire gagner du temps, vous soulager de la charge mentale liée à la communication, et vous proposer des créations qui vous ressemblent.
+                </p>
+
+                
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="animate-fadeInUp">
+            <div class="container">
+                <h2>Ce que je vous propose</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-10 mt-12">
+                    <!-- Service Category 1: Communication écrite -->
+                    <div class="category-block bg-primary-bg p-8 rounded-lg shadow-lg text-center hover:translate-y-[-8px] hover:shadow-xl transition-all duration-300">
+                        
+                        <h3 class="font-sans text-2xl md:text-3xl font-bold text-accent-green mb-4">Communication écrite</h3>
+                        <ul class="service-item-list list-none p-0 mt-5">
+                            <li>Rédaction d'emails professionnels</li>
+                            <li>Contenu pour réseaux sociaux</li>
+                            <li>Textes clairs et impactants</li>
+                        </ul>
+                    </div>
+                    <!-- Service Category 2: Identité visuelle simple -->
+                    <div class="category-block bg-primary-bg p-8 rounded-lg shadow-lg text-center hover:translate-y-[-8px] hover:shadow-xl transition-all duration-300">
+                        
+                        <h3 class="font-sans text-2xl md:text-3xl font-bold text-accent-green mb-4">Identité visuelle simple</h3>
+                        <ul class="service-item-list list-none p-0 mt-5">
+                            <li>Création de logo basique</li>
+                            <li>Sélection couleurs & typographies</li>
+                            <li>Cartes de visite</li>
+                        </ul>
+                    </div>
+                    <!-- Service Category 3: Visuels & supports -->
+                    <div class="category-block bg-primary-bg p-8 rounded-lg shadow-lg text-center hover:translate-y-[-8px] hover:shadow-xl transition-all duration-300">
+                       
+                        <h3 class="font-sans text-2xl md:text-3xl font-bold text-accent-green mb-4">Visuels & supports</h3>
+                        <ul class="service-item-list list-none p-0 mt-5">
+                            <li>Visuels Canva personnalisés</li>
+                            <li>Invitations & faire-part</li>
+                            <li>Supports sur-mesure</li>
+                            <li>Illustrations légères</li>
+                        </ul>
+                    </div>
+                    <!-- Service Category 4: Impression (en option) -->
+                    <div class="category-block bg-primary-bg p-8 rounded-lg shadow-lg text-center hover:translate-y-[-8px] hover:shadow-xl transition-all duration-300">
+                        
+                        <h3 class="font-sans text-2xl md:text-3xl font-bold text-accent-green mb-4">Impression (en option)</h3>
+                        <ul class="service-item-list list-none p-0 mt-5">
+                            <li>Faire-part</li>
+                            <li>Invitations</li>
+                            <li>Cartes de visite</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="animate-fadeInUp bg-primary-bg text-center">
+            <div class="container">
+                <h2>Tarifs</h2>
+                <p class="text-lg md:text-xl max-w-2xl mx-auto">
+                    Chaque projet est unique et mérite une attention particulière.
+                    Pour obtenir une offre personnalisée qui correspond parfaitement à vos besoins,
+                    merci de me contacter directement.
+                </p>
+                <p class="text-lg md:text-xl max-w-2xl mx-auto mt-4 font-semibold text-accent-green">
+                    Je serai ravie d'échanger avec vous pour établir un devis sur mesure.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="animate-fadeInUp">
+            <div class="container">
+                <h2>Contactez-moi</h2>
+                <p class="text-xl md:text-2xl mb-10 max-w-3xl mx-auto px-4">
+                    Vous avez un projet, une question ou simplement besoin d'aide pour vos écrits ou visuels ?
+                    Je serai ravie d'échanger avec vous.
+                </p>
+
+                <form id="contact-form" class="bg-primary-bg p-8 md:p-10 rounded-xl shadow-2xl max-w-2xl mx-auto mt-12 hover:shadow-3xl transition-shadow duration-300">
+                    <div class="form-group mb-5 text-left">
+                        <label for="name" class="block mb-2 font-semibold text-text-dark">Nom</label>
+                        <input type="text" id="name" name="name" required
+                               class="w-full p-3 border border-accent-green rounded-md text-text-dark bg-white focus:outline-none focus:border-text-dark focus:ring-2 focus:ring-accent-green/50 transition-all duration-200">
+                    </div>
+                    <div class="form-group mb-5 text-left">
+                        <label for="email" class="block mb-2 font-semibold text-text-dark">Email</label>
+                        <input type="email" id="email" name="email" required
+                               class="w-full p-3 border border-accent-green rounded-md text-text-dark bg-white focus:outline-none focus:border-text-dark focus:ring-2 focus:ring-accent-green/50 transition-all duration-200">
+                    </div>
+                    <div class="form-group mb-5 text-left">
+                        <label for="subject" class="block mb-2 font-semibold text-text-dark">Sujet</label>
+                        <input type="text" id="subject" name="subject" required
+                               class="w-full p-3 border border-accent-green rounded-md text-text-dark bg-white focus:outline-none focus:border-text-dark focus:ring-2 focus:ring-accent-green/50 transition-all duration-200">
+                    </div>
+                    <div class="form-group mb-7 text-left">
+                        <label for="message" class="block mb-2 font-semibold text-text-dark">Message</label>
+                        <textarea id="message" name="message" required
+                                  class="w-full p-3 border border-accent-green rounded-md text-text-dark bg-white min-h-[120px] resize-y focus:outline-none focus:border-text-dark focus:ring-2 focus:ring-accent-green/50 transition-all duration-200"></textarea>
+                    </div>
+                    <button type="submit"
+                            class="bg-accent-green text-white font-semibold py-4 px-8 rounded-full text-xl hover:bg-green-700 hover:scale-105 transition-all duration-300 shadow-md hover:shadow-lg">
+                        Envoyer le message
+                    </button>
+                    <div id="form-messages" class="mt-6 p-4 rounded-md font-bold hidden opacity-0 transition-opacity duration-300" role="alert"></div>
+                </form>
+
+                <div class="contact-info mt-16 flex flex-col md:flex-row justify-center items-center gap-8 md:gap-16 flex-wrap text-xl">
+                    <p class="flex items-center gap-3 text-text-dark">
+                        <span class="text-3xl text-accent-green">✉️</span> Email : <a href="mailto:zoepetrisot.communication@gmail.com" class="text-text-dark hover:text-accent-green hover:underline transition-colors duration-200">zoepetrisot.communication@gmail.com</a>
+                    </p>
+                    <p class="flex items-center gap-3 text-text-dark">
+                        <span class="text-3xl text-accent-green">📞</span> Téléphone : <a href="tel:0764447027" class="text-text-dark hover:text-accent-green hover:underline transition-colors duration-200">07 64 44 70 27</a>
+                    </p>
+                    <p class="flex items-center gap-3 text-text-dark">
+                        <span class="text-3xl text-accent-green">🌐</span> Réseaux : <a href="#" class="text-text-dark hover:text-accent-green hover:underline transition-colors duration-200">Zoé Pétrisot Communication</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-text-dark text-primary-bg text-center py-10 md:py-16 mt-20 relative overflow-hidden">
+        <div class="botanical-accent absolute top-[-50px] left-1/2 -translate-x-1/2 w-full max-w-2xl md:max-w-4xl opacity-70 z-0">
+            <img src="https://via.placeholder.com/800x100/f5f5dc/8fbc8f?text=🌿+Cadre+Botanique" alt="Cadre botanique décoratif" class="w-full h-auto">
+        </div>
+        <div class="relative z-10">
+            <p class="text-sm md:text-base mb-2">&copy; 2026 Zoé Pétrisot. Tous droits réservés.</p>
+            <p class="text-lg md:text-xl font-display text-accent-green">Communication écrite et visuelle</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const contactForm = document.getElementById('contact-form');
+            const formMessages = document.getElementById('form-messages');
+
+            contactForm.addEventListener('submit', async (event) => {
+                event.preventDefault(); // Stop default form submission
+
+                formMessages.classList.add('hidden', 'opacity-0');
+                formMessages.classList.remove('bg-green-100', 'text-green-800', 'border-green-400', 'bg-red-100', 'text-red-800', 'border-red-400');
+                formMessages.textContent = '';
+
+                const name = document.getElementById('name').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const subject = document.getElementById('subject').value.trim();
+                const message = document.getElementById('message').value.trim();
+
+                if (!name || !email || !subject || !message) {
+                    displayMessage('Veuillez remplir tous les champs du formulaire.', 'error');
+                    return;
+                }
+
+                if (!isValidEmail(email)) {
+                    displayMessage('Veuillez entrer une adresse email valide.', 'error');
+                    return;
+                }
+
+                // Simulate form submission
+                // In a real application, you would send this data to a server using fetch()
+                // Example:
+                /*
+                try {
+                    const response = await fetch('/api/contact', { // Replace with your actual API endpoint
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                        },
+                        body: JSON.stringify({ name, email, subject, message }),
+                    });
+
+                    if (response.ok) {
+                        displayMessage('Votre message a été envoyé avec succès !', 'success');
+                        contactForm.reset();
+                    } else {
+                        const errorData = await response.json();
+                        displayMessage(errorData.message || 'Une erreur est survenue lors de l\'envoi du message.', 'error');
+                    }
+                } catch (error) {
+                    displayMessage('Une erreur réseau est survenue. Veuillez réessayer plus tard.', 'error');
+                }
+                */
+
+                // Simulated success after 1 second
+                setTimeout(() => {
+                    displayMessage('Votre message a été envoyé avec succès ! Je vous répondrai sous peu.', 'success');
+                    contactForm.reset();
+                }, 1000);
+            });
+
+            function isValidEmail(email) {
+                const regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                return regex.test(email);
+            }
+
+            function displayMessage(msg, type) {
+                formMessages.textContent = msg;
+                if (type === 'success') {
+                    formMessages.classList.add('bg-green-100', 'text-green-800', 'border-green-400', 'border');
+                } else if (type === 'error') {
+                    formMessages.classList.add('bg-red-100', 'text-red-800', 'border-red-400', 'border');
+                }
+                formMessages.classList.remove('hidden');
+                setTimeout(() => {
+                    formMessages.classList.add('opacity-100');
+                }, 10); // Small delay to allow 'hidden' to be removed before transition
+                formMessages.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        });
+    </script>
+</body>
+</html>
